@@ -6,17 +6,19 @@ golangci-lint = "latest"
 node = "latest"
 pnpm = "latest"
 python = "latest"
+ruby = "latest"
 rust = "latest"
+uv = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = [
-  "bun",
-  "deno",
-  "go",
-  "node",
-  "npm",
-  "pnpm",
-  "python",
-  "rust",
-  "terraform",
+    "bun",
+    "deno",
+    "go",
+    "node",
+    "python",
+    "ruby",
+    "rust",
+    "terraform"
 ]
+minimum_release_age = "3d"
